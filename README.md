@@ -1,5 +1,12 @@
 # PyTypeInfer Engine
 
+PyTypeInfer is an experimental Python type-inference project built around Python's AST module. It explores a constrained subset of static type analysis using custom type-variable and type-representation structures.
+
+## Scope and limitations
+
+This is not a replacement for mypy, pyright, or Python's runtime. Inference coverage is limited to constructs implemented in this repository. Results may be incomplete or incorrect for unsupported syntax, dynamic behavior, imports, and complex control flow.
+
+
 PyTypeInfer Engine is a zero-dependency static type inference and abstract interpretation engine written entirely in Python 3.12 standard library. It parses Python Abstract Syntax Trees (ASTs), constructs Control-Flow Graphs (CFGs), performs unification-based Hindley-Milner type inference, applies flow-sensitive type narrowing via guard analysis, tracks numeric and string intervals through abstract interpretation, resolves parametric polymorphism and generic type constraints, checks structural subtyping (protocols), detects dead-code paths, and emits deterministic diagnostic JSON reports.
 
 ## Architecture
